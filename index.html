@@ -1,0 +1,1477 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nuvia — Ihr Weg zu einem besseren Stoffwechsel</title>
+  <meta name="description" content="Nuvia Diet Kapseln unterstützen Ihren Stoffwechsel natürlich mit Grüntee, Guarana & Vitamin B3. Reduzieren Sie Heißhunger, steigern Sie Ihre Energie. 60-Tage Geld-zurück-Garantie. EU-hergestellt. Jetzt kaufen!" />
+  <meta property="og:title" content="Nuvia Diet Kapseln — Natürliche Unterstützung für Ihren Stoffwechsel" />
+  <meta property="og:description" content="Unterstützen Sie Ihren Stoffwechsel natürlich. Vegan, glutenfrei, GVO-frei. 60-Tage Geld-zurück-Garantie. Jetzt bestellen!" />
+  <meta property="og:image" content="images/nuvia-diet-capsules-hero.webp" />
+  <meta property="og:type" content="product" />
+  <meta property="og:locale" content="de_DE" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Nuvia Diet Kapseln — Natürliche Unterstützung für Ihren Stoffwechsel" />
+  <meta name="twitter:description" content="Unterstützen Sie Ihren Stoffwechsel natürlich. 60-Tage Geld-zurück-Garantie." />
+  <meta name="twitter:image" content="images/nuvia-diet-capsules-hero.webp" />
+  <link rel="canonical" href="https://trynuvia.vercel.app/" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <style>
+    /* ─── CSS Variables — Baseado no shop.buynuvia.com ─────────────────────────────────── */
+    :root {
+      --primary:       #3BBA4C;
+      --primary-dark:  #2d9c3b;
+      --secondary:     #fff5f4;
+      --bg:            #ffffff;
+      --dark:          #20331b;
+      --text:          #20331b;
+      --text-muted:    #6b7a66;
+      --cta-bg:        #3BBA4C;
+      --cta-text:      #ffffff;
+      --alert-bg:      #20331b;
+      --alert-text:    #ffffff;
+      --trust-bg:      #f7f9f8;
+      --border:        #e8f0e6;
+      --star:          #f59e0b;
+      --footer-text:   #ADCDA4;
+      --accent-green:  #00482E;
+
+      --font-heading:  'Inter', sans-serif;
+      --font-body:     'Inter', sans-serif;
+
+      --radius-card:   12px;
+      --radius-btn:    99rem;
+      --radius-img:    16px;
+      --shadow-card:   0 4px 20px rgba(32, 51, 27, 0.08);
+      --shadow-hero:   0 24px 48px rgba(32, 51, 27, 0.15);
+      --transition:    all 0.2s ease;
+    }
+
+    /* ─── Reset & Base ──────────────────────────────────── */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html { scroll-behavior: smooth; }
+    body {
+      font-family: var(--font-body);
+      font-size: 16px;
+      line-height: 1.6;
+      color: var(--text);
+      background: var(--bg);
+    }
+    img { max-width: 100%; height: auto; display: block; }
+    a { color: inherit; text-decoration: none; }
+    ul { list-style: none; }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    /* ─── Buttons ───────────────────────────────────────── */
+    .btn-primary {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: var(--cta-bg);
+      color: var(--cta-text);
+      font-family: var(--font-heading);
+      font-weight: 600;
+      font-size: 1rem;
+      padding: 14px 32px;
+      border-radius: var(--radius-btn);
+      border: none;
+      cursor: pointer;
+      text-align: center;
+      transition: var(--transition);
+      line-height: 1.2;
+    }
+    .btn-primary:hover {
+      background: var(--primary-dark);
+      transform: translateY(-2px);
+      box-shadow: 0 8px 24px rgba(59, 186, 76, 0.35);
+    }
+    .btn-primary svg {
+      width: 16px;
+      height: 16px;
+    }
+    .btn-outline {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #ffffff;
+      color: var(--primary);
+      font-family: var(--font-heading);
+      font-weight: 600;
+      font-size: 0.95rem;
+      padding: 12px 28px;
+      border-radius: var(--radius-btn);
+      border: 1.5px solid var(--primary);
+      cursor: pointer;
+      transition: var(--transition);
+    }
+    .btn-outline:hover {
+      background: var(--primary);
+      color: #fff;
+    }
+
+    /* ─── B1 — Alert Bar ────────────────────────────────── */
+    #announcement-bar {
+      background: var(--alert-bg);
+      color: var(--alert-text);
+      text-align: center;
+      padding: 12px 16px;
+      font-size: 0.875rem;
+      font-weight: 500;
+    }
+    #announcement-bar .badges {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 32px;
+      flex-wrap: wrap;
+    }
+    #announcement-bar .badge {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    #announcement-bar .badge i {
+      color: var(--primary);
+    }
+
+    /* ─── B2 — Navbar ───────────────────────────────────── */
+    #header {
+      background: #ffffff;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      box-shadow: 0 2px 12px rgba(32, 51, 27, 0.08);
+      border-bottom: 1px solid var(--border);
+    }
+    .nav-inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 24px;
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    .nav-logo {
+      font-family: var(--font-heading);
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: var(--dark);
+      letter-spacing: -0.02em;
+    }
+    .nav-links {
+      display: flex;
+      gap: 32px;
+      align-items: center;
+    }
+    .nav-links a {
+      color: var(--text);
+      font-size: 0.9rem;
+      font-weight: 500;
+      transition: var(--transition);
+    }
+    .nav-links a:hover { color: var(--primary); }
+    .nav-cta .btn-primary {
+      padding: 10px 24px;
+      font-size: 0.9rem;
+    }
+
+    /* ─── B3 — Hero ─────────────────────────────────────── */
+    #hero {
+      min-height: 90vh;
+      background: var(--secondary);
+      background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 800" preserveAspectRatio="xMidYMid slice"><rect fill="%23fff5f4" width="1440" height="800"/><circle fill="%23fff0ee" cx="200" cy="200" r="300"/><circle fill="%23ffeeec" cx="1200" cy="600" r="400"/></svg>');
+      background-size: cover;
+      background-position: center;
+      display: flex;
+      align-items: center;
+      overflow: hidden;
+      position: relative;
+    }
+    .hero-inner {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: center;
+      padding: 80px 24px;
+      max-width: 1200px;
+      margin: 0 auto;
+      width: 100%;
+    }
+    .hero-text { color: var(--dark); }
+    .hero-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      background: rgba(59, 186, 76, 0.1);
+      border: 1px solid rgba(59, 186, 76, 0.3);
+      color: var(--primary-dark);
+      font-size: 0.75rem;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 50px;
+      margin-bottom: 24px;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+    }
+    .hero-text h1 {
+      font-family: var(--font-heading);
+      font-size: clamp(2.2rem, 4.5vw, 3.5rem);
+      font-weight: 700;
+      line-height: 1.1;
+      margin-bottom: 24px;
+      color: var(--dark);
+      letter-spacing: -0.02em;
+    }
+    .hero-text h1 .highlight { color: var(--primary); }
+    .hero-subtext {
+      font-size: 1.1rem;
+      color: var(--text-muted);
+      line-height: 1.7;
+      margin-bottom: 16px;
+    }
+    .hero-tagline {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-bottom: 32px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      flex-wrap: wrap;
+    }
+    .hero-tagline span {
+      display: flex;
+      align-items: center;
+      gap: 4px;
+    }
+    .hero-cta-group {
+      display: flex;
+      flex-direction: column;
+      gap: 16px;
+      align-items: flex-start;
+    }
+    .hero-cta-group .btn-primary {
+      font-size: 1.05rem;
+      padding: 16px 36px;
+    }
+    .hero-guarantee {
+      font-size: 0.85rem;
+      color: var(--text-muted);
+      display: flex;
+      align-items: center;
+      gap: 6px;
+    }
+    .hero-img-col {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      position: relative;
+    }
+    .hero-product-img {
+      width: 85%;
+      max-width: 480px;
+      height: auto;
+      object-fit: contain;
+      filter: drop-shadow(0 24px 48px rgba(32, 51, 27, 0.2));
+      position: relative;
+      z-index: 1;
+      border-radius: 24px;
+    }
+
+    /* ─── Tags Footer ───────────────────────────────────── */
+    .hero-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-top: 32px;
+    }
+    .hero-tag {
+      background: rgba(32, 51, 27, 0.05);
+      border: 1px solid var(--border);
+      color: var(--dark);
+      font-size: 0.75rem;
+      font-weight: 500;
+      padding: 6px 14px;
+      border-radius: 50px;
+    }
+
+    /* ─── B4 — Trust Strip ──────────────────────────────── */
+    #trust {
+      background: var(--trust-bg);
+      border-top: 1px solid var(--border);
+      border-bottom: 1px solid var(--border);
+      padding: 32px 0;
+    }
+    .trust-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 32px 48px;
+      align-items: center;
+    }
+    .trust-badge {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      color: var(--text);
+    }
+    .trust-badge .icon {
+      width: 40px;
+      height: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(59, 186, 76, 0.1);
+      border-radius: 10px;
+      color: var(--primary);
+      font-size: 1.2rem;
+    }
+    .trust-badge-text strong {
+      display: block;
+      font-weight: 600;
+      font-size: 0.9rem;
+      color: var(--dark);
+    }
+    .trust-badge-text span {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+
+    /* ─── B5 — Social Proof ─────────────────────────────── */
+    #social-proof {
+      background: var(--primary);
+      padding: 56px 0;
+      color: #fff;
+      text-align: center;
+    }
+    .social-proof-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 24px 64px;
+    }
+    .stat-item { padding: 8px 24px; }
+    .stat-number {
+      font-family: var(--font-heading);
+      font-size: clamp(2.2rem, 4vw, 3rem);
+      font-weight: 700;
+      line-height: 1.1;
+    }
+    .stat-label {
+      font-size: 0.9rem;
+      opacity: 0.9;
+      margin-top: 6px;
+      font-weight: 500;
+    }
+    .stat-divider {
+      width: 1px;
+      background: rgba(255,255,255,0.25);
+      align-self: stretch;
+    }
+
+    /* ─── B6 — Benefits ─────────────────────────────────── */
+    #benefits {
+      padding: 100px 0;
+      background: var(--bg);
+    }
+    .benefits-header {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 64px;
+    }
+    .section-label {
+      display: inline-block;
+      background: rgba(59, 186, 76, 0.1);
+      color: var(--primary);
+      font-size: 0.75rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.1em;
+      padding: 6px 16px;
+      border-radius: 50px;
+      margin-bottom: 20px;
+    }
+    .section-h2 {
+      font-family: var(--font-heading);
+      font-size: clamp(1.8rem, 3vw, 2.6rem);
+      font-weight: 700;
+      color: var(--dark);
+      line-height: 1.2;
+      margin-bottom: 20px;
+      letter-spacing: -0.02em;
+    }
+    .section-body {
+      font-size: 1.05rem;
+      color: var(--text-muted);
+      line-height: 1.75;
+    }
+    .section-body + .section-body { margin-top: 16px; }
+    .urgency-badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      background: #fff5f4;
+      border: 1px solid #ffd4cf;
+      color: #c45c4a;
+      font-size: 0.9rem;
+      font-weight: 600;
+      padding: 10px 20px;
+      border-radius: 50px;
+      margin-top: 28px;
+    }
+    .benefits-layout {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 64px;
+      align-items: center;
+    }
+    .benefits-img {
+      display: flex;
+      justify-content: center;
+    }
+    .benefits-img img {
+      width: 100%;
+      max-width: 400px;
+      border-radius: 24px;
+      object-fit: contain;
+      filter: drop-shadow(var(--shadow-hero));
+    }
+
+    /* ─── B7 — Features Grid ────────────────────────────── */
+    #features {
+      padding: 100px 0;
+      background: var(--trust-bg);
+    }
+    .features-header {
+      text-align: center;
+      margin-bottom: 64px;
+    }
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      margin-bottom: 48px;
+    }
+    .feature-card {
+      background: var(--bg);
+      border-radius: var(--radius-card);
+      padding: 32px;
+      box-shadow: var(--shadow-card);
+      border: 1px solid var(--border);
+      transition: var(--transition);
+    }
+    .feature-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 12px 32px rgba(32, 51, 27, 0.12);
+    }
+    .feature-icon {
+      width: 48px;
+      height: 48px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: rgba(59, 186, 76, 0.1);
+      border-radius: 12px;
+      margin-bottom: 20px;
+      color: var(--primary);
+      font-size: 1.4rem;
+    }
+    .feature-title {
+      font-family: var(--font-heading);
+      font-weight: 600;
+      font-size: 1.1rem;
+      color: var(--dark);
+      margin-bottom: 12px;
+    }
+    .feature-desc {
+      font-size: 0.92rem;
+      color: var(--text-muted);
+      line-height: 1.65;
+    }
+    .features-cta { text-align: center; }
+
+    /* ─── B8 — Reviews ──────────────────────────────────── */
+    #reviews {
+      padding: 100px 0;
+      background: var(--bg);
+    }
+    .reviews-header {
+      text-align: center;
+      margin-bottom: 64px;
+    }
+    .reviews-subheadline {
+      font-size: 1.05rem;
+      color: var(--text-muted);
+      margin-top: 12px;
+    }
+    .reviews-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 24px;
+      margin-bottom: 48px;
+    }
+    .review-card {
+      background: var(--trust-bg);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-card);
+      padding: 32px;
+      box-shadow: var(--shadow-card);
+    }
+    .review-stars {
+      color: var(--star);
+      font-size: 1.1rem;
+      margin-bottom: 16px;
+      letter-spacing: 2px;
+    }
+    .review-body {
+      font-size: 0.95rem;
+      line-height: 1.7;
+      color: var(--text);
+      margin-bottom: 20px;
+      font-style: italic;
+    }
+    .reviewer-name {
+      font-weight: 600;
+      font-size: 0.9rem;
+      color: var(--dark);
+    }
+    .reviewer-location {
+      font-size: 0.82rem;
+      color: var(--text-muted);
+    }
+    .reviews-stats {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 48px;
+      background: var(--secondary);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-card);
+      padding: 40px;
+    }
+    .review-stat { text-align: center; }
+    .review-stat .number {
+      font-family: var(--font-heading);
+      font-size: 2.2rem;
+      font-weight: 700;
+      color: var(--primary);
+    }
+    .review-stat .label {
+      font-size: 0.9rem;
+      color: var(--text-muted);
+      margin-top: 4px;
+      font-weight: 500;
+    }
+
+    /* ─── B9 — FAQ ──────────────────────────────────────── */
+    #faq {
+      padding: 100px 0;
+      background: var(--trust-bg);
+    }
+    .faq-header {
+      text-align: center;
+      margin-bottom: 64px;
+    }
+    .faq-list {
+      max-width: 800px;
+      margin: 0 auto;
+    }
+    .faq-item {
+      border-bottom: 1px solid var(--border);
+      background: var(--bg);
+      margin-bottom: 12px;
+      border-radius: var(--radius-card);
+      overflow: hidden;
+    }
+    .faq-question {
+      width: 100%;
+      text-align: left;
+      padding: 20px 24px;
+      background: none;
+      border: none;
+      cursor: pointer;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 16px;
+      font-family: var(--font-heading);
+      font-size: 1rem;
+      font-weight: 600;
+      color: var(--dark);
+      transition: var(--transition);
+    }
+    .faq-question:hover { color: var(--primary); }
+    .faq-icon {
+      flex-shrink: 0;
+      width: 28px;
+      height: 28px;
+      border-radius: 50%;
+      background: var(--trust-bg);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 1.2rem;
+      font-weight: 400;
+      color: var(--primary);
+      transition: var(--transition);
+    }
+    .faq-answer {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.35s ease;
+    }
+    .faq-answer p {
+      padding: 0 24px 20px 24px;
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      line-height: 1.75;
+    }
+    .faq-item.open .faq-answer { max-height: 400px; }
+    .faq-item.open .faq-icon { transform: rotate(45deg); background: var(--primary); color: #fff; }
+
+    /* ─── B10 — SEO Block (crawler-visible, visually hidden) */
+    #seo-content {
+      position: absolute;
+      left: -9999px;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip: rect(0,0,0,0);
+      white-space: nowrap;
+    }
+
+    /* ─── B11 — Footer ──────────────────────────────────── */
+    #footer {
+      background: var(--dark);
+      color: var(--footer-text);
+      padding: 80px 0 32px;
+    }
+    .footer-inner {
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr 1fr;
+      gap: 48px;
+      margin-bottom: 64px;
+    }
+    .footer-brand .footer-logo {
+      font-family: var(--font-heading);
+      font-size: 1.5rem;
+      font-weight: 700;
+      color: #ffffff;
+      margin-bottom: 20px;
+      letter-spacing: -0.02em;
+    }
+    .footer-brand p {
+      font-size: 0.875rem;
+      line-height: 1.7;
+      color: var(--footer-text);
+      max-width: 300px;
+    }
+    .footer-contact {
+      margin-top: 20px;
+      font-size: 0.875rem;
+    }
+    .footer-contact a { color: #ffffff; }
+    .footer-col h4 {
+      font-weight: 600;
+      font-size: 0.85rem;
+      color: var(--footer-text);
+      margin-bottom: 20px;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+    }
+    .footer-col ul li { margin-bottom: 12px; }
+    .footer-col ul li a {
+      font-size: 0.875rem;
+      color: #ffffff;
+      transition: var(--transition);
+      cursor: pointer;
+    }
+    .footer-col ul li a:hover { color: var(--primary); }
+    .footer-bottom {
+      border-top: 1px solid rgba(255,255,255,0.1);
+      padding-top: 32px;
+      display: flex;
+      flex-direction: column;
+      gap: 20px;
+    }
+    .footer-secure {
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      font-size: 0.85rem;
+      color: var(--footer-text);
+    }
+    .footer-secure i {
+      color: var(--primary);
+    }
+    .footer-disclaimer {
+      font-size: 0.75rem;
+      color: var(--footer-text);
+      line-height: 1.7;
+      opacity: 0.8;
+    }
+    .distributor-notice {
+      background: rgba(255,255,255,0.05);
+      border-left: 3px solid var(--primary);
+      padding: 16px 20px;
+      margin: 20px 0;
+      font-size: 0.8rem;
+      color: var(--footer-text);
+      line-height: 1.6;
+    }
+    .copyright {
+      font-size: 0.8rem;
+      color: var(--footer-text);
+      margin-top: 16px;
+    }
+
+    /* ─── Legal Modals ──────────────────────────────────── */
+    .modal-overlay {
+      display: none;
+      position: fixed;
+      inset: 0;
+      background: rgba(32, 51, 27, 0.7);
+      z-index: 1000;
+      align-items: flex-end;
+      justify-content: center;
+    }
+    .modal-overlay.active { display: flex; }
+    .modal-drawer {
+      background: #fff;
+      border-radius: 24px 24px 0 0;
+      width: 100%;
+      max-width: 720px;
+      max-height: 85vh;
+      overflow-y: auto;
+      padding: 48px 40px;
+      position: relative;
+      animation: slideUp 0.3s ease;
+    }
+    @keyframes slideUp {
+      from { transform: translateY(100%); }
+      to   { transform: translateY(0); }
+    }
+    .modal-close {
+      position: absolute;
+      top: 24px; right: 28px;
+      background: var(--trust-bg);
+      border: none;
+      cursor: pointer;
+      width: 40px; height: 40px;
+      border-radius: 50%;
+      font-size: 1.4rem;
+      display: flex; align-items: center; justify-content: center;
+      color: var(--text-muted);
+      transition: var(--transition);
+    }
+    .modal-close:hover { background: var(--border); }
+    .modal-drawer h2 {
+      font-family: var(--font-heading);
+      font-size: 1.6rem;
+      font-weight: 700;
+      color: var(--dark);
+      margin-bottom: 24px;
+      letter-spacing: -0.02em;
+    }
+    .modal-drawer h3 {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--dark);
+      margin: 24px 0 12px;
+    }
+    .modal-drawer p {
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      line-height: 1.75;
+      margin-bottom: 16px;
+    }
+
+    /* ─── Responsive ────────────────────────────────────── */
+    @media (max-width: 900px) {
+      .hero-inner {
+        grid-template-columns: 1fr;
+        text-align: center;
+        gap: 40px;
+        padding: 60px 24px;
+      }
+      .hero-cta-group { align-items: center; }
+      .hero-img-col { order: -1; }
+      .hero-product-img { max-width: 280px; }
+      .hero-tags { justify-content: center; }
+
+      .benefits-layout { grid-template-columns: 1fr; }
+      .benefits-img { order: -1; }
+
+      .features-grid { grid-template-columns: 1fr 1fr; }
+      .reviews-grid { grid-template-columns: 1fr; }
+
+      .footer-inner { grid-template-columns: 1fr 1fr; gap: 40px; }
+
+      .nav-links { display: none; }
+      
+      #announcement-bar .badges { gap: 16px; }
+    }
+
+    @media (max-width: 600px) {
+      .features-grid { grid-template-columns: 1fr; }
+      .trust-grid { gap: 20px 32px; }
+      .social-proof-grid { gap: 16px 32px; }
+      .stat-divider { display: none; }
+      .modal-drawer { padding: 32px 24px; }
+      .reviews-stats { gap: 24px; }
+      .footer-inner { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- ═══════════════════════════════════════════════════════
+     B1 — ALERT BAR
+═══════════════════════════════════════════════════════ -->
+<div id="announcement-bar" role="banner">
+  <div class="badges">
+    <div class="badge"><i class="fas fa-shield-halved"></i> 60-Tage Geld-zurück-Garantie</div>
+    <div class="badge"><i class="fas fa-truck-fast"></i> Schneller Versand</div>
+    <div class="badge"><i class="fas fa-lock"></i> Vertraulich und Sicher</div>
+  </div>
+</div>
+
+<!-- ═══════════════════════════════════════════════════════
+     B2 — NAVBAR
+═══════════════════════════════════════════════════════ -->
+<header id="header" role="navigation">
+  <div class="nav-inner">
+    <a href="#hero" class="nav-logo" aria-label="Nuvia Home">
+      <img src="images/nuvia-logo-official.webp" alt="Nuvia Logo Offiziell" height="28" style="display: block;" />
+    </a>
+    <nav class="nav-links" aria-label="Hauptnavigation">
+      <a href="#benefits">Vorteile</a>
+      <a href="#features">Wirkung</a>
+      <a href="#reviews">Bewertungen</a>
+      <a href="#faq">FAQ</a>
+    </nav>
+    <div class="nav-cta">
+      <a href="https://www.fasttrack36.com/PHPWHDRK/2R2SF35W/?uid=47727" class="btn-primary" rel="noopener">Jetzt Bestellen</a>
+    </div>
+  </div>
+</header>
+
+<!-- ═══════════════════════════════════════════════════════
+     B3 — HERO
+═══════════════════════════════════════════════════════ -->
+<section id="hero" aria-labelledby="hero-h1">
+  <div class="hero-inner">
+    <div class="hero-text">
+      <div class="hero-badge"><i class="fas fa-leaf"></i> Natürliche Inhaltsstoffe</div>
+      <h1 id="hero-h1">
+        Ihr Weg zu einem <span class="highlight">besseren Stoffwechsel</span>
+      </h1>
+      <p class="hero-subtext">
+        Natürliche Inhaltsstoffe für Ihr Gewichtsmanagement. Nuvia unterstützt Ihren Energiestoffwechsel, hilft bei der Kontrolle von Heißhunger und steigert Ihre Energie — mit einer einfachen Kapsel täglich.
+      </p>
+      <p class="hero-tagline">
+        <span><i class="fas fa-check"></i> Vegan</span>
+        <span><i class="fas fa-check"></i> Glutenfrei</span>
+        <span><i class="fas fa-check"></i> GVO-frei</span>
+      </p>
+      <div class="hero-cta-group">
+        <a href="https://www.fasttrack36.com/PHPWHDRK/2R2SF35W/?uid=47727" class="btn-primary" rel="noopener">
+          Jetzt Nuvia Kaufen
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 0L6.59 1.41L12.17 7H0V9H12.17L6.59 14.59L8 16L16 8L8 0Z" fill="currentColor"/></svg>
+        </a>
+        <p class="hero-guarantee"><i class="fas fa-shield-halved"></i> Risikofrei mit 60-Tage-Garantie</p>
+      </div>
+      <div class="hero-tags">
+        <span class="hero-tag">Vegan</span>
+        <span class="hero-tag">Glutenfrei</span>
+        <span class="hero-tag">GMO-frei</span>
+        <span class="hero-tag">Stoffwechsel</span>
+        <span class="hero-tag">Energie</span>
+        <span class="hero-tag">Gewichtsmanagement</span>
+      </div>
+    </div>
+    <div class="hero-img-col">
+      <img
+        class="hero-product-img"
+        src="images/nuvia-diet-capsules-hero.webp"
+        alt="Nuvia Diet Kapseln - Natürliches Nahrungsergänzungsmittel für Stoffwechsel und Gewichtsmanagement"
+        width="480"
+        height="480"
+        loading="eager"
+      />
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════
+     B4 — TRUST STRIP
+═══════════════════════════════════════════════════════ -->
+<section id="trust" aria-label="Vertrauensindikatoren">
+  <div class="container">
+    <div class="trust-grid">
+      <div class="trust-badge">
+        <div class="icon"><i class="fas fa-money-bill-wave"></i></div>
+        <div class="trust-badge-text">
+          <strong>60-Tage Garantie</strong>
+          <span>Volle Rückerstattung</span>
+        </div>
+      </div>
+      <div class="trust-badge">
+        <div class="icon"><i class="fas fa-truck"></i></div>
+        <div class="trust-badge-text">
+          <strong>Schneller Versand</strong>
+          <span>3–5 Werktage Lieferzeit</span>
+        </div>
+      </div>
+      <div class="trust-badge">
+        <div class="icon"><i class="fas fa-users"></i></div>
+        <div class="trust-badge-text">
+          <strong>Vertraulich & Sicher</strong>
+          <span>SSL-verschlüsselt</span>
+        </div>
+      </div>
+      <div class="trust-badge">
+        <div class="icon"><i class="fas fa-award"></i></div>
+        <div class="trust-badge-text">
+          <strong>EU-Herstellung</strong>
+          <span>Höchste Qualitätsstandards</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════
+     B5 — SOCIAL PROOF
+═══════════════════════════════════════════════════════ -->
+<section id="social-proof" aria-label="Kundenstatistiken">
+  <div class="container">
+    <div class="social-proof-grid">
+      <div class="stat-item">
+        <div class="stat-number">5M+</div>
+        <div class="stat-label">Flaschen verkauft</div>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <div class="stat-number">4.8★</div>
+        <div class="stat-label">Durchschnittsbewertung</div>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <div class="stat-number">4.200+</div>
+        <div class="stat-label">Bewertungen</div>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat-item">
+        <div class="stat-number">60 Tage</div>
+        <div class="stat-label">Geld-zurück-Garantie</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════
+     B6 — BENEFITS
+═══════════════════════════════════════════════════════ -->
+<section id="benefits" aria-labelledby="benefits-h2">
+  <div class="container">
+    <div class="benefits-layout">
+      <div class="benefits-text">
+        <div class="section-label">Warum Nuvia funktioniert</div>
+        <h2 id="benefits-h2" class="section-h2">
+          Unterstützen Sie Ihre Gewichtsabnahme mit einer natürlichen Lösung
+        </h2>
+        <p class="section-body">
+          Mit zunehmendem Alter verlangsamt sich der Stoffwechsel, was die Gewichtsabnahme erschwert. Nuvia wurde mit Inhaltsstoffen entwickelt, die zu einem normalen Energiestoffwechsel beitragen, damit Sie endlich Ergebnisse sehen und sich wieder wohlfühlen können.
+        </p>
+        <p class="section-body">
+          Die Formel kombiniert Niacin (Vitamin B3) mit sorgfältig ausgewählten pflanzlichen Extrakten wie Grüntee, Guarana und Himbeerfruchtextrakt. Diese natürlichen Inhaltsstoffe arbeiten synergistisch zusammen, um Ihren Stoffwechsel zu unterstützen, das Hungergefühl zu regulieren und Ihr Energieniveau zu steigern.
+        </p>
+        <div class="urgency-badge">
+          <i class="fas fa-fire"></i> Hohe Nachfrage — Jetzt bestellen und bis zu 50% sparen
+        </div>
+        <br /><br />
+        <a href="https://www.fasttrack36.com/PHPWHDRK/2R2SF35W/?uid=47727" class="btn-primary" rel="noopener">
+          Jetzt Nuvia Testen
+          <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 0L6.59 1.41L12.17 7H0V9H12.17L6.59 14.59L8 16L16 8L8 0Z" fill="currentColor"/></svg>
+        </a>
+      </div>
+      <div class="benefits-img">
+        <img
+          src="images/nuvia-natural-ingredients-formula.webp"
+          alt="Nuvia natürliche Inhaltsstoffe Formel mit Grüntee, Guarana und Vitamin B3 für Stoffwechselunterstützung"
+          width="400"
+          height="400"
+          loading="lazy"
+        />
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════
+     B7 — FEATURES GRID
+═══════════════════════════════════════════════════════ -->
+<section id="features" aria-labelledby="features-h2">
+  <div class="container">
+    <div class="features-header">
+      <div class="section-label">Wirkung</div>
+      <h2 id="features-h2" class="section-h2">
+        Sechs Gründe, warum Nuvia Ihre natürliche Wahl ist
+      </h2>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-fire-flame-curved"></i></div>
+        <div class="feature-title">Unterstützt den Stoffwechsel</div>
+        <p class="feature-desc">Niacin trägt zu einem normalen Energiestoffwechsel bei und hilft, Müdigkeit zu reduzieren — damit Sie sich den ganzen Tag über leistungsfähiger fühlen.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-apple-whole"></i></div>
+        <div class="feature-title">Reduziert Heißhunger</div>
+        <p class="feature-desc">Die natürliche Rezeptur hilft, das Hungergefühl besser zu kontrollieren und Heißhungerattacken vorzubeugen — für mehr Kontrolle über Ihre Ernährung.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-bolt"></i></div>
+        <div class="feature-title">Steigert die Energie</div>
+        <p class="feature-desc">Guarana und Grüntee liefern natürliche Pflanzenstoffe für mehr Energie — ohne den typischen Koffein-Crash von Energydrinks.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-pills"></i></div>
+        <div class="feature-title">Einfache Einnahme</div>
+        <p class="feature-desc">Nur eine Kapsel täglich mit Wasser. Einfach und bequem für Ihren Alltag, ob zu Hause, im Büro oder unterwegs.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-leaf"></i></div>
+        <div class="feature-title">Natürliche Inhaltsstoffe</div>
+        <p class="feature-desc">100% natürlich, GVO-frei, glutenfrei. Hergestellt in der EU nach strengen Qualitätsstandards für Ihre Sicherheit.</p>
+      </div>
+      <div class="feature-card">
+        <div class="feature-icon"><i class="fas fa-shield-halved"></i></div>
+        <div class="feature-title">Geprüfte Qualität</div>
+        <p class="feature-desc">Jede Charge wird nach gängigen Qualitätskriterien produziert. Transparente Rezeptur — Sie wissen genau, was Sie einnehmen.</p>
+      </div>
+    </div>
+    <div class="features-cta">
+      <a href="https://www.fasttrack36.com/PHPWHDRK/2R2SF35W/?uid=47727" class="btn-primary" rel="noopener">
+        Nuvia Bestellen
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none"><path d="M8 0L6.59 1.41L12.17 7H0V9H12.17L6.59 14.59L8 16L16 8L8 0Z" fill="currentColor"/></svg>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════
+     B8 — REVIEWS
+═══════════════════════════════════════════════════════ -->
+<section id="reviews" aria-labelledby="reviews-h2">
+  <div class="container">
+    <div class="reviews-header">
+      <div class="section-label">Echte Kundenbewertungen</div>
+      <h2 id="reviews-h2" class="section-h2">
+        Was unsere Kunden über Nuvia sagen
+      </h2>
+      <p class="reviews-subheadline">
+        Verifizierte Käufe aus Deutschland, Österreich und der Schweiz
+      </p>
+    </div>
+    <div class="reviews-grid">
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-body">
+          "Mit Nuvia fühle ich mich energiegeladener und esse deutlich weniger. Nach 3 Wochen merke ich deutliche Unterschiede! Die Kapseln sind einfach super."
+        </p>
+        <div class="reviewer-name">Sarah M.</div>
+        <div class="reviewer-location">München, Deutschland</div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-body">
+          "Endlich ein Produkt, das hält, was es verspricht. Die Einnahme ist super einfach, ich habe weniger Heißhunger und fühle mich wacher."
+        </p>
+        <div class="reviewer-name">Thomas K.</div>
+        <div class="reviewer-location">Wien, Österreich</div>
+      </div>
+      <div class="review-card">
+        <div class="review-stars">★★★★★</div>
+        <p class="review-body">
+          "Natürliche Inhaltsstoffe, keine Nebenwirkungen, und ich merke wirklich einen Unterschied. Mein Energielevel ist stabil. Klare Empfehlung!"
+        </p>
+        <div class="reviewer-name">Anna B.</div>
+        <div class="reviewer-location">Zürich, Schweiz</div>
+      </div>
+    </div>
+    <div class="reviews-stats">
+      <div class="review-stat">
+        <div class="number">4.8★</div>
+        <div class="label">Durchschnittsnote</div>
+      </div>
+      <div class="review-stat">
+        <div class="number">4.200+</div>
+        <div class="label">Bewertungen</div>
+      </div>
+      <div class="review-stat">
+        <div class="number">92%</div>
+        <div class="label">Weiterempfehlung</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════
+     B9 — FAQ
+═══════════════════════════════════════════════════════ -->
+<section id="faq" aria-labelledby="faq-h2">
+  <div class="container">
+    <div class="faq-header">
+      <div class="section-label">FAQ</div>
+      <h2 id="faq-h2" class="section-h2">
+        Häufig gestellte Fragen
+      </h2>
+    </div>
+    <div class="faq-list" role="list">
+
+      <div class="faq-item" role="listitem">
+        <button class="faq-question" aria-expanded="false">
+          Was ist Nuvia?
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Nuvia ist ein tägliches Nahrungsergänzungsmittel, das entwickelt wurde, um die allgemeine Gesundheit und das Wohlbefinden zu unterstützen. Es kombiniert gezielte Vitamine, Mineralien und pflanzliche Extrakte, die zu einem ausgewogenen Stoffwechsel, Energieniveau und Appetitkontrolle beitragen.</p>
+        </div>
+      </div>
+
+      <div class="faq-item" role="listitem">
+        <button class="faq-question" aria-expanded="false">
+          Wie und wann sollte ich Nuvia einnehmen?
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Nehmen Sie eine Kapsel pro Tag, vorzugsweise nach dem Frühstück oder Mittagessen. Die Einnahme zusammen mit einer Mahlzeit unterstützt die optimale Aufnahme und Wirksamkeit. Wir empfehlen, Nuvia nicht nach dem Mittagessen einzunehmen, da es natürliche Koffeinquellen enthält.</p>
+        </div>
+      </div>
+
+      <div class="faq-item" role="listitem">
+        <button class="faq-question" aria-expanded="false">
+          Muss ich Nuvia jeden Tag einnehmen?
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Ja. Für die besten Ergebnisse nehmen Sie täglich eine Kapsel ein. Die regelmäßige Einnahme hilft, die Vorteile des Nahrungsergänzungsmittels langfristig aufrechtzuerhalten.</p>
+        </div>
+      </div>
+
+      <div class="faq-item" role="listitem">
+        <button class="faq-question" aria-expanded="false">
+          Kann ich mehr als eine Kapsel pro Tag einnehmen?
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Nein. Überschreiten Sie nicht die empfohlene Dosis von einer Kapsel pro Tag, es sei denn, ein Arzt empfiehlt dies ausdrücklich.</p>
+        </div>
+      </div>
+
+      <div class="faq-item" role="listitem">
+        <button class="faq-question" aria-expanded="false">
+          Welche Optionen bieten Sie an?
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Sie können zwischen Paketen mit 1, 2, 3 oder 5 Flaschen wählen. Die größeren Pakete werden mit kostenlosem Versand und Rabatten von bis zu 50% angeboten — ein tolles Angebot für langfristige Anwender.</p>
+        </div>
+      </div>
+
+      <div class="faq-item" role="listitem">
+        <button class="faq-question" aria-expanded="false">
+          Für wen ist Nuvia geeignet?
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Nuvia ist ideal für Menschen, die Unterstützung bei der Kontrolle von Heißhunger, der Portionskontrolle und der Stoffwechselgesundheit suchen. Egal, ob Sie abnehmen oder einen gesunden Lebensstil aufrechterhalten möchten — Nuvia passt zu einer Vielzahl von Bedürfnissen.</p>
+        </div>
+      </div>
+
+      <div class="faq-item" role="listitem">
+        <button class="faq-question" aria-expanded="false">
+          Wie funktioniert die 60-Tage-Geld-zurück-Garantie?
+          <span class="faq-icon" aria-hidden="true">+</span>
+        </button>
+        <div class="faq-answer">
+          <p>Wir bieten eine volle 60-Tage-Geld-zurück-Garantie. Wenn Sie aus irgendeinem Grund nicht zufrieden sind, kontaktieren Sie uns innerhalb von 60 Tagen nach dem Kauf und wir erstatten Ihnen den vollen Kaufpreis zurück — ohne Wenn und Aber.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ═══════════════════════════════════════════════════════
+     B10 — SEO BLOCK (visually hidden, crawler-readable)
+═══════════════════════════════════════════════════════ -->
+<section id="seo-content" aria-hidden="true">
+  <h2>Was ist Nuvia und wie unterstützt es den Stoffwechsel?</h2>
+  <p><strong>Nuvia</strong> ist ein Nahrungsergänzungsmittel in Kapselform, das entwickelt wurde, um den Stoffwechsel auf natürliche Weise zu unterstützen und das allgemeine Wohlbefinden zu fördern. Die Formel kombiniert <strong>Vitamin B3 (Niacin)</strong> mit sorgfältig ausgewählten pflanzlichen Extrakten wie Grüntee, Guarana, Himbeerfruchtextrakt und N-Acetyl-L-Carnitin.</p>
+
+  <h2>Die wissenschaftliche Basis der Nuvia-Inhaltsstoffe</h2>
+  <p>Das enthaltene <strong>Niacin</strong> trägt laut EU-Verordnung zu einem normalen Energiestoffwechsel bei und hilft, Müdigkeit zu verringern. <strong>Grüntee-Extrakt</strong> ist reich an Polyphenolen und wird traditionell zur Unterstützung des Stoffwechsels verwendet. <strong>Guarana</strong> liefert natürliches Koffein für mehr Wachheit und Energie.</p>
+
+  <h2>Für wen ist Nuvia geeignet?</h2>
+  <p>Nuvia richtet sich an erwachsene Männer und Frauen ab 18 Jahren, die ihr <strong>Gewichtsmanagement natürlich unterstützen</strong> möchten. Besonders geeignet ist es für Menschen mit sitzender Tätigkeit oder stressigem Alltag.</p>
+
+  <h2>Qualität und Sicherheit bei Nuvia</h2>
+  <p>Nuvia wird in der <strong>EU hergestellt</strong> und unterliegt strengen Qualitätskontrollen. Das Produkt ist GVO-frei, glutenfrei und ohne künstliche Zusatzstoffe. Verantwortliches Lebensmittelunternehmen: FitSmart B.V., Amsterdam, Niederlande.</p>
+
+  <h2>Häufige Fragen zu Nuvia Kapseln</h2>
+  <p>Konsumenten fragen oft nach der <strong>Unterscheidung von Nuvia zu anderen Produkten</strong>. Der entscheidende Unterschied liegt in der transparenten Formulierung. Die 60-Tage-Geld-zurück-Garantie ermöglicht es, das Produkt risikofrei zu testen.</p>
+</section>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Product",
+  "name": "Nuvia Diet Kapseln",
+  "image": [
+    "images/nuvia-diet-capsules-hero.webp",
+    "images/nuvia-natural-ingredients-formula.webp"
+  ],
+  "description": "Nuvia Diet Kapseln unterstützen Ihren Stoffwechsel natürlich mit Grüntee, Guarana und Vitamin B3. Vegan, glutenfrei, GVO-frei.",
+  "brand": {
+    "@type": "Brand",
+    "name": "Nuvia"
+  },
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "4.8",
+    "reviewCount": "4200",
+    "bestRating": "5",
+    "worstRating": "1"
+  },
+  "offers": {
+    "@type": "Offer",
+    "url": "https://nuviacaps.com/de",
+    "priceCurrency": "EUR",
+    "availability": "https://schema.org/InStock",
+    "seller": {
+      "@type": "Organization",
+      "name": "Nuvia"
+    }
+  }
+}
+</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "Wie und wann sollte ich Nuvia einnehmen?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nehmen Sie eine Kapsel pro Tag, vorzugsweise nach dem Frühstück oder Mittagessen. Die Einnahme zusammen mit einer Mahlzeit unterstützt die optimale Aufnahme."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Für wen ist Nuvia geeignet?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Nuvia ist ideal für Menschen, die Unterstützung bei der Kontrolle von Heißhunger und der Stoffwechselgesundheit suchen."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Wie funktioniert die 60-Tage-Geld-zurück-Garantie?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Wir bieten eine volle 60-Tage-Geld-zurück-Garantie. Bei Unzufriedenheit erstatten wir den vollen Kaufpreis zurück."
+      }
+    }
+  ]
+}
+</script>
+
+<!-- ═══════════════════════════════════════════════════════
+     B11 — FOOTER
+═══════════════════════════════════════════════════════ -->
+<footer id="footer">
+  <div class="container">
+    <div class="footer-inner">
+      <div class="footer-brand">
+        <img src="images/nuvia-logo-official.webp" alt="Nuvia Logo" height="28" style="display: block; filter: brightness(0) invert(1);" />
+        <p>Nuvia Produkte sind Nahrungsergänzungsmittel zur Unterstützung eines gesunden Lebensstils und sind nicht dazu bestimmt, Krankheiten zu diagnostizizieren, behandeln, heilen oder vorzubeugen.</p>
+        <div class="distributor-notice">
+          <strong>Hinweis:</strong> Nuvia® wird von einem unabhängigen autorisierten Distributor vertrieben. Wir sind nicht der Hersteller. Alle Marken und Logos sind Eigentum ihrer jeweiligen Inhaber.
+        </div>
+        <div class="footer-contact">
+          Support: <a href="mailto:support@nuvia.com">support@nuvia.com</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Über Nuvia</h4>
+        <ul>
+          <li><a href="#features">Inhaltsstoffe</a></li>
+          <li><a href="#benefits">Wie es funktioniert</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Support</h4>
+        <ul>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a onclick="openModal('contact')">Kontakt</a></li>
+          <li><a onclick="openModal('shipping')">Versand</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Rechtliches</h4>
+        <ul>
+          <li><a onclick="openModal('terms')">AGB</a></li>
+          <li><a onclick="openModal('privacy')">Datenschutz</a></li>
+          <li><a onclick="openModal('returns')">Rückgabe</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="footer-secure">
+        <i class="fas fa-lock"></i>
+        <span>100% sichere Transaktionen dank SSL-Verschlüsselung</span>
+      </div>
+      <p class="footer-disclaimer">
+        Nuvia Produkte sind Nahrungsergänzungsmittel zur Unterstützung eines gesunden Lebensstils und sind nicht dazu bestimmt, Krankheiten zu diagnostizieren, behandeln, heilen oder vorzubeugen. Sie sind kein Ersatz für eine gesunde, abwechslungsreiche und ausgewogene Ernährung. Die Informationen auf dieser Website wurden mit Sorgfalt zusammengestellt, aber nicht von einer Behörde oder medizinischen Institution bestätigt. Wir empfehlen, vor der Einnahme von Nahrungsergänzungsmitteln einen Arzt zu konsultieren, insbesondere wenn Sie schwanger sind, stillen, an einer bestehenden Erkrankung leiden oder andere Medikamente einnehmen. Individuelle Ergebnisse können variieren. Unsere Nahrungsergänzungsmittel sind nur für Erwachsene bestimmt.
+      </p>
+      <p class="copyright">© 2026 Nuvia. Alle Rechte vorbehalten.</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ═══════════════════════════════════════════════════════
+     LEGAL MODALS
+═══════════════════════════════════════════════════════ -->
+
+<!-- Privacy Policy -->
+<div id="modal-privacy" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-privacy-title">
+  <div class="modal-drawer">
+    <button class="modal-close" onclick="closeModal('privacy')" aria-label="Schließen">×</button>
+    <h2 id="modal-privacy-title">Datenschutzerklärung</h2>
+    <p>Wir nehmen den Schutz Ihrer persönlichen Daten sehr ernst. Diese Datenschutzerklärung informiert Sie darüber, wie wir Ihre Daten erheben, verwenden und schützen.</p>
+    <h3>1. Verantwortlicher</h3>
+    <p>FitSmart B.V., Blasiusstraat 84 H, 1091 CW Amsterdam, Niederlande. Bei Fragen: support@nuvia.com</p>
+    <h3>2. Erhebung und Verarbeitung</h3>
+    <p>Wir erheben personenbezogene Daten bei Bestellungen und Kontaktaufnahme. Diese werden ausschließlich zur Vertragsabwicklung verwendet.</p>
+    <h3>3. Ihre Rechte</h3>
+    <p>Sie haben das Recht auf Auskunft, Berichtigung, Löschung oder Einschränkung der Verarbeitung Ihrer Daten.</p>
+  </div>
+</div>
+
+<!-- Terms of Service -->
+<div id="modal-terms" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-terms-title">
+  <div class="modal-drawer">
+    <button class="modal-close" onclick="closeModal('terms')" aria-label="Schließen">×</button>
+    <h2 id="modal-terms-title">Allgemeine Geschäftsbedingungen</h2>
+    <h3>1. Geltungsbereich</h3>
+    <p>Diese AGB gelten für alle Bestellungen über unsere Website.</p>
+    <h3>2. Vertragsschluss</h3>
+    <p>Durch Absenden der Bestellung geben Sie ein verbindliches Angebot ab. Der Vertrag kommt mit unserer Auftragsbestätigung zustande.</p>
+    <h3>3. Widerrufsrecht</h3>
+    <p>Sie haben das Recht, binnen 14 Tagen ohne Angabe von Gründen diesen Vertrag zu widerrufen.</p>
+  </div>
+</div>
+
+<!-- Returns & Refunds -->
+<div id="modal-returns" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-returns-title">
+  <div class="modal-drawer">
+    <button class="modal-close" onclick="closeModal('returns')" aria-label="Schließen">×</button>
+    <h2 id="modal-returns-title">Rückgabe & Erstattung</h2>
+    <h3>60-Tage Geld-zurück-Garantie</h3>
+    <p>Wir bieten eine volle 60-Tage-Geld-zurück-Garantie. Bei Unzufriedenheit erstatten wir den vollen Kaufpreis zurück.</p>
+    <h3>Wie funktioniert die Rückgabe?</h3>
+    <p>1. Kontaktieren Sie uns unter support@nuvia.com<br>2. Geben Sie Ihre Bestellnummer an<br>3. Wir veranlassen die Erstattung</p>
+  </div>
+</div>
+
+<!-- Contact -->
+<div id="modal-contact" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-contact-title">
+  <div class="modal-drawer">
+    <button class="modal-close" onclick="closeModal('contact')" aria-label="Schließen">×</button>
+    <h2 id="modal-contact-title">Kontakt</h2>
+    <h3>E-Mail</h3>
+    <p>support@nuvia.com</p>
+    <h3>Adresse</h3>
+    <p>FitSmart B.V.<br>Blasiusstraat 84 H<br>1091 CW Amsterdam<br>Niederlande</p>
+  </div>
+</div>
+
+<!-- Shipping -->
+<div id="modal-shipping" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="modal-shipping-title">
+  <div class="modal-drawer">
+    <button class="modal-close" onclick="closeModal('shipping')" aria-label="Schließen">×</button>
+    <h2 id="modal-shipping-title">Versand</h2>
+    <h3>Lieferzeit</h3>
+    <p>Die Lieferzeit beträgt in der Regel 3–5 Werktage nach Zahlungseingang.</p>
+    <h3>Versandkosten</h3>
+    <p>Ab 2 Flaschen bieten wir kostenlosen Versand an.</p>
+    <h3>Liefergebiet</h3>
+    <p>Wir versenden nach Deutschland, Österreich und der Schweiz.</p>
+  </div>
+</div>
+
+<script>
+  // FAQ Accordion
+  document.querySelectorAll('.faq-question').forEach(button => {
+    button.addEventListener('click', () => {
+      const faqItem = button.parentElement;
+      const isOpen = faqItem.classList.contains('open');
+      
+      document.querySelectorAll('.faq-item').forEach(item => {
+        item.classList.remove('open');
+        item.querySelector('.faq-question').setAttribute('aria-expanded', 'false');
+      });
+      
+      if (!isOpen) {
+        faqItem.classList.add('open');
+        button.setAttribute('aria-expanded', 'true');
+      }
+    });
+  });
+
+  // Modal Functions
+  function openModal(modalId) {
+    document.getElementById('modal-' + modalId).classList.add('active');
+    document.body.style.overflow = 'hidden';
+  }
+
+  function closeModal(modalId) {
+    document.getElementById('modal-' + modalId).classList.remove('active');
+    document.body.style.overflow = '';
+  }
+
+  document.querySelectorAll('.modal-overlay').forEach(overlay => {
+    overlay.addEventListener('click', (e) => {
+      if (e.target === overlay) {
+        overlay.classList.remove('active');
+        document.body.style.overflow = '';
+      }
+    });
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') {
+      document.querySelectorAll('.modal-overlay.active').forEach(modal => {
+        modal.classList.remove('active');
+      });
+      document.body.style.overflow = '';
+    }
+  });
+</script>
+
+</body>
+</html>
